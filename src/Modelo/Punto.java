@@ -1,13 +1,9 @@
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
+
 package Modelo;
 
 /**
- * Está clase permite el manejo de una coordenada cartesiana X,Y 
- * @author madarme
+ *
+ * @author Jorge Orlando
  */
 public class Punto implements Comparable{
     
@@ -167,12 +163,35 @@ public class Punto implements Comparable{
     }
 
     @Override
-    public int compareTo(Object o) {
-        throw new UnsupportedOperationException("Not supported yet."); //To change body of generated methods, choose Tools | Templates.
-    }
+    /**
+     * Necesario implementar para realizar el método ordenar en Función
+     */
+    
+    
+    public int compareTo(Object obj) {
+        //throw new UnsupportedOperationException("Not supported yet."); //To change body of generated methods, choose Tools | Templates.
+        final Punto other = (Punto) obj;
+        
+        int vari = 0;
+        
+        if(this.getX()>other.getX()){
+            vari=1;
+        }else{
+            if(this.getX()==other.getX() && this.getY()>other.getY());
+            vari=1;
+        }
+        
+        if(this.getX()<other.getX()){
+            vari=-1;
+        }else{
+            if(this.getX()==other.getX()&& this.getY()<other.getY());
+            vari=-1;
+        }
+        
+        return vari;    }
     
     
     
     
-    
+
 }

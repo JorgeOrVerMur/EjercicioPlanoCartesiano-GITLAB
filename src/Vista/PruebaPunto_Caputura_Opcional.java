@@ -10,8 +10,7 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * http://www.aprendeaprogramar.com/mod/resource/view.php?id=462
- * @author madarme
+ * @author Jorge Orlando
  */
 public class PruebaPunto_Caputura_Opcional {
     public static void main(String[] args) {
